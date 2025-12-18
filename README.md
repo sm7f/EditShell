@@ -1,6 +1,5 @@
 # 🐙 Octopus Terminal
 
-> Uma intro elegante e personalizável para seu terminal Linux com um polvo hacker em ASCII art!
 
 <div align="center">
 
@@ -55,7 +54,7 @@
 
 ## ✨ Características
 
-- 🎨 **Visual Atraente**: ASCII art colorido de polvo hacker
+- 🎨 **Visual Atraente**: ASCII art colorido de polvo
 - 📊 **Info do Sistema**: Exibe dados relevantes (user, hostname, OS, uptime, IP)
 - 💬 **Mensagens Dinâmicas**: Frases motivacionais aleatórias a cada login
 - 🎯 **Leve e Rápido**: Script otimizado que carrega instantaneamente
@@ -258,7 +257,7 @@ Contribuições são muito bem-vindas! Aqui está como você pode ajudar:
 
 ### v1.0.0 (2025-12-18)
 - 🎉 Release inicial
-- ✨ ASCII art do polvo hacker
+- ✨ ASCII art do polvo
 - 📊 Informações do sistema
 - 💬 Mensagens motivacionais aleatórias
 - 🎨 Suporte a cores
@@ -285,16 +284,14 @@ in the Software without restriction...
 
 **Seu Nome**
 
-- 🐙 GitHub: [@seu_usuario](https://github.com/seu_usuario)
-- 💼 LinkedIn: [seu-perfil](https://linkedin.com/in/seu-perfil)
-- 🎯 TryHackMe: [seu_perfil](https://tryhackme.com/p/seu_perfil)
-- 📧 Email: seu.email@exemplo.com
+- 🐙 GitHub: [@SM7F](https://github.com/sm7f)
+- 💼 LinkedIn: [Linkedin](www.linkedin.com/in/herberth-amorim-sm7f)
+- 🎯 TryHackMe: [Try](https://tryhackme.com/p/metalas.smf)
 
 ---
 
 ## 🙏 Agradecimentos
 
-- 🌊 Inspirado pela comunidade de cybersecurity e hackers éticos
 - 🎨 ASCII art da comunidade de arte em terminal
 - 💻 Comunidade Linux e open source
 - 🐙 A todos os polvos que são gênios do multitasking
@@ -315,6 +312,5 @@ in the Software without restriction...
 
 **🐙 "8 tentáculos, infinitas possibilidades!" 🐙**
 
-Made with 💜 by hackers, for hackers
 
 </div>
