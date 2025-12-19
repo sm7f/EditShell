@@ -14,7 +14,7 @@ BOLD='\033[1m'
 
 clear
 
-# POLVO HACKER (o original que ficou legal!)
+
 echo -e "${PURPLE}"
 cat << "EOF"
                                   ___
